@@ -1,0 +1,4 @@
+panel,al,hsa,reported,lower95,upper95,common,common_lower95,common_upper95
+validation,124.11,130.97,6.86,1.66,14.07,5.57,0.38,12.97
+test,65.23,73.06,7.83,1.38,15.07,3.89,-0.87,8.90
+external,206.14,209.42,3.27,0.06,7.01,3.27,0.06,7.01
